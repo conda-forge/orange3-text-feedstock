@@ -1,5 +1,5 @@
 {% set name = "Orange3-Text" %}
-{% set version = "1.18.0" %}
+{% set version = "1.18.1" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -9,7 +9,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_').lower() }}-{{ version }}.tar.gz
-  sha256: 35fe56627f1445536d26c9d88c13dc9481575bc3d92fe7e96f156c213873645d
+  sha256: 8de03cc0428375fb67cdd264866e135a5bb85f7555e3de84255b0c8ad66cd870
 
 build:
   number: 0
@@ -60,7 +60,7 @@ requirements:
     - simhash >=1.11.0
     - shapely >=2.0
     - six
-    - tokenizers
+    - tokenizers <1
     - tweepy >=4.0.0
     - ufal.udpipe >=1.2.0.3
     - trimesh >=3.9.8
